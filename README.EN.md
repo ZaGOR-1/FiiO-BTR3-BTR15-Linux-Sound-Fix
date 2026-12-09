@@ -1,5 +1,7 @@
 # FiiO BTR3 and BTR15 on Linux (Ubuntu/Kubuntu): USB audio and PipeWire troubleshooting
 
+**Language:** [🇺🇦 Українська](README.md) | [🇬🇧 English](README.EN.md)
+
 > **Practical troubleshooting notes and reproducible audio recovery procedures.** This README describes two separate cases in which a FiiO USB DAC is detected by Linux but produces no sound: intermittent audio failures with the BTR3 and no sound from the BTR15 in `EQ DevKit` mode. It also covers testing the built-in Lenovo/Realtek microphone after changing PipeWire settings.
 >
 > **Important:** These are findings from a specific laptop, not universal fixes. A buffer of `1024` helped with the BTR3, but long-term stability has not been established. For the BTR15, sound was restored by changing settings on the DAC itself, without additional Linux configuration changes. Change one parameter at a time whenever possible and verify the result.
